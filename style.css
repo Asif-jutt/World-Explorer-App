@@ -1,0 +1,157 @@
+/* Reset + Base Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #2c3e50, #34495e);
+    padding: 12px 25px;
+    position: sticky; /* makes it stick when scrolling */
+    top: 0; /* keeps it at the very top */
+    z-index: 1000; /* ensures it stays above other elements */
+}
+.navbar .logo {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+    margin: 0;
+}
+.navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+.navbar .nav-links a:hover {
+    color: #1abc9c;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+    color: white;
+    min-height: 300px;
+    position: relative;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* overlay for text visibility */
+}
+.hero h1, 
+.hero p, 
+.search-box {
+    position: relative;
+    z-index: 1;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 1.2rem;
+}
+.search-box {
+    margin-top: 20px;
+}
+.search-box input {
+    padding: 12px 15px;
+    width: 280px;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+.search-box button {
+    padding: 12px 20px;
+    background-color: #2ecc71;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    color: white;
+    font-weight: bold;
+}
+.search-box button:hover {
+    background-color: #27ae60;
+}
+
+/* Results Section */
+main {
+    flex: 1;
+}
+#results {
+    padding: 30px 20px 60px;
+    max-width: 900px;
+    margin: auto;
+}
+.country-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 0.4s ease;
+}
+.country-card img.flag {
+    width: 150px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+.country-card h2 {
+    margin-bottom: 8px;
+}
+.country-card .stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 15px 0;
+}
+.country-card .stats p {
+    margin: 0;
+}
+.weather {
+    margin-top: 20px;
+    background: #ecf0f1;
+    border-radius: 10px;
+    padding: 15px;
+}
+.weather h3 {
+    margin-top: 0;
+}
+.error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: linear-gradient(90deg, #2c3e50, #34495e);
+    color: white;
+    padding: 15px;
+    font-size: 0.9rem;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

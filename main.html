@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Explorer App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">🌍 World Explorer</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Countries</a></li>
+            <li><a href="#">Weather</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section with Search -->
+    <header class="hero">
+        <h1>Discover Countries & Weather</h1>
+        <p>Search any country to explore details and current weather.</p>
+        <div class="search-box">
+            <input type="text" id="countryInput" placeholder="Enter country name (e.g. Japan)">
+            <button onclick="searchCountry()">Search</button>
+        </div>
+    </header>
+
+    <!-- Results Section -->
+    <main>
+        <section id="results"></section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 World Explorer | Built for Learning</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+</body>
+</html>
